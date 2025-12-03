@@ -1,0 +1,30 @@
+# Build and binaries
+/build/
+/bin/
+/out/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+
+# Other
+*.log
+*.tmp
+*.cache
+.DS_Store
+Thumbs.db
+*.out
+.DS_Store
+*/.DS_Store
+build/
+cmake-build-debug/
+.idea/
+.vscode
+cacti/obj_opt
+cacti/cacti
+d4-7/
